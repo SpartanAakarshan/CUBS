@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+    <!-- Gradient Definitions -->
+    <defs>
+        <linearGradient id="cubsGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#FF6B4A"/>
+            <stop offset="50%" style="stop-color:#FF3399"/>
+            <stop offset="100%" style="stop-color:#3366FF"/>
+        </linearGradient>
+    </defs>
+
+    <!-- CUBS Text Group -->
+    <g fill="url(#cubsGradient)" transform="translate(50, 150)">
+        <!-- C -->
+        <path d="M 0 0 
+                C 0 0, 30 0, 50 0 
+                C 80 0, 80 30, 80 40
+                L 80 50
+                L 60 50
+                C 60 40, 60 30, 50 30
+                L 30 30
+                C 20 30, 20 40, 20 50
+                L 20 70
+                C 20 80, 20 90, 30 90
+                L 50 90
+                C 60 90, 60 80, 60 70
+                L 80 70
+                C 80 80, 80 100, 50 100
+                L 30 100
+                C 0 100, 0 70, 0 60
+                L 0 0 Z"/>
+
+        <!-- U -->
+        <path d="M 100 0
+                L 100 70
+                C 100 90, 120 100, 140 100
+                L 160 100
+                C 180 100, 200 90, 200 70
+                L 200 0
+                L 180 0
+                L 180 70
+                C 180 80, 170 80, 160 80
+                L 140 80
+                C 130 80, 120 80, 120 70
+                L 120 0 Z"/>
+
+        <!-- Paw inside U -->
+        <path d="M 150 30
+                C 145 25, 140 25, 135 30
+                C 130 35, 130 40, 135 45
+                L 145 55
+                C 150 60, 155 60, 160 55
+                L 170 45
+                C 175 40, 175 35, 170 30
+                C 165 25, 160 25, 155 30 Z"/>
+
+        <!-- B -->
+        <path d="M 220 0
+                L 220 100
+                L 270 100
+                C 290 100, 300 90, 300 80
+                L 300 70
+                C 300 60, 290 55, 280 50
+                C 290 45, 300 40, 300 30
+                L 300 20
+                C 300 10, 290 0, 270 0 Z
+                M 240 20
+                L 260 20
+                C 270 20, 280 25, 280 30
+                L 280 35
+                C 280 40, 270 45, 260 45
+                L 240 45 Z
+                M 240 55
+                L 260 55
+                C 270 55, 280 60, 280 65
+                L 280 70
+                C 280 75, 270 80, 260 80
+                L 240 80 Z"/>
+
+        <!-- S -->
+        <path d="M 320 0
+                C 350 0, 360 20, 360 30
+                L 360 40
+                L 340 40
+                C 340 30, 330 20, 320 20
+                L 310 20
+                C 300 20, 290 25, 290 35
+                C 290 45, 300 50, 310 50
+                L 330 50
+                C 350 50, 360 70, 360 80
+                L 360 90
+                C 360 100, 350 120, 320 120
+                L 310 120
+                C 280 120, 270 100, 270 90
+                L 270 80
+                L 290 80
+                C 290 90, 300 100, 310 100
+                L 320 100
+                C 330 100, 340 95, 340 85
+                C 340 75, 330 70, 320 70
+                L 300 70
+                C 280 70, 270 50, 270 40
+                L 270 30
+                C 270 20, 280 0, 310 0 Z"/>
+    </g>
+
+    <!-- COLLEGES & UNIVERSITIES BUILDING SPORTS text -->
+    <g transform="translate(50, 300)" fill="#FFFFFF">
+        <text font-family="Montserrat, sans-serif" font-size="24" font-weight="600">
+            <tspan x="0" y="0">COLLEGES &amp;</tspan>
+            <tspan x="0" y="30">UNIVERSITIES</tspan>
+            <tspan x="0" y="60">BUILDING SPORTS</tspan>
+        </text>
+    </g>
+</svg>

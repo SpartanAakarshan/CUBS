@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Register for CUBS Tournament - Chess, Basketball, and Cricket competitions">
+    <meta name="keywords" content="CUBS registration, tournament registration, college sports registration">
+    <title>Registration - CUBS</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="icon" type="image/x-icon" href="/assets/img/favicon.ico">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <div class="nav-brand">CUBS</div>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="disciplines.html">Disciplines</a></li>
+                <li><a href="register.html" aria-current="page">Register</a></li>
+                <li><a href="schedule.html">Schedule</a></li>
+                <li><a href="teams.html">Teams</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section">
+            <div class="container">
+                <h1 class="text-center mb-lg">Tournament Registration</h1>
+                <p class="text-center mb-lg" style="font-size: 1.125rem; max-width: 600px; margin: 0 auto 2rem;">
+                    Follow these step-by-step instructions to register your team or individual participation for CUBS tournaments.
+                </p>
+
+                <!-- Registration Steps -->
+                <div class="section-sm">
+                    <h2>Registration Process</h2>
+                    <div class="grid grid-3">
+                        <div class="card">
+                            <h3 class="card-title">Step 1: Prepare Information</h3>
+                            <p>Gather all required information and download the registration template.</p>
+                            <ul>
+                                <li>School/University details</li>
+                                <li>Team/Individual information</li>
+                                <li>Player roster and contacts</li>
+                                <li>Captain designation</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card">
+                            <h3 class="card-title">Step 2: Complete Registration</h3>
+                            <p>Fill out the CSV template with accurate information and make payment.</p>
+                            <ul>
+                                <li>Use provided CSV template</li>
+                                <li>Follow naming conventions</li>
+                                <li>Complete payment process</li>
+                                <li>Prepare email submission</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card">
+                            <h3 class="card-title">Step 3: Submit & Confirm</h3>
+                            <p>Email your registration and wait for confirmation from organizers.</p>
+                            <ul>
+                                <li>Send to registration email</li>
+                                <li>Use correct subject format</li>
+                                <li>Attach completed CSV</li>
+                                <li>Await confirmation</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Required Information -->
+                <div class="section-sm">
+                    <h2>Required Information</h2>
+                    <div class="card">
+                        <h3 class="card-title">Registration Fields</h3>
+                        <p>Please ensure you have all the following information ready before starting your registration:</p>
+                        
+                        <div class="grid grid-2 mt-md">
+                            <div>
+                                <h4>Institution Details</h4>
+                                <ul>
+                                    <li><strong>School Name:</strong> Full official name of your college/university</li>
+                                    <li><strong>Institution Type:</strong> College, University, Institute</li>
+                                    <li><strong>Location:</strong> City and state</li>
+                                </ul>
+                                
+                                <h4>Team/Event Information</h4>
+                                <ul>
+                                    <li><strong>Event:</strong> Chess, Basketball, or Cricket</li>
+                                    <li><strong>Team Name:</strong> Your team's chosen name</li>
+                                    <li><strong>Competition Type:</strong> Team or Individual (Chess only)</li>
+                                </ul>
+                            </div>
+                            
+                            <div>
+                                <h4>Contact Information</h4>
+                                <ul>
+                                    <li><strong>Captain Name:</strong> Team captain or individual participant</li>
+                                    <li><strong>Contact Email:</strong> Primary email for communication</li>
+                                    <li><strong>Contact Phone:</strong> Mobile number with country code</li>
+                                    <li><strong>Alternate Contact:</strong> Backup contact person</li>
+                                </ul>
+                                
+                                <h4>Player Roster</h4>
+                                <ul>
+                                    <li><strong>Player Names:</strong> Full names of all participants</li>
+                                    <li><strong>Student IDs:</strong> Valid student identification numbers</li>
+                                    <li><strong>Positions:</strong> Playing positions (if applicable)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Registration Template -->
+                <div class="section-sm">
+                    <h2>Registration Template</h2>
+                    <div class="card">
+                        <h3 class="card-title">Download Sample CSV</h3>
+                        <p>Download our sample registration CSV file to see the exact format required. Fill in your information following the same structure.</p>
+                        
+                        <div class="mt-md mb-md">
+                            <button id="csv-download-btn" class="btn btn-primary" style="margin-right: 1rem;">
+                                📄 Download Sample CSV
+                            </button>
+                            <a href="#csv-preview" class="btn btn-outline">View CSV Format</a>
+                        </div>
+                        
+                        <div id="csv-preview" class="mt-md" style="background: var(--neutral-100); padding: 1rem; border-radius: var(--border-radius); overflow-x: auto;">
+                            <h4>CSV Format Preview:</h4>
+                            <pre style="font-size: 0.875rem; margin: 0.5rem 0;"><code>school_name,event,team_name,captain_name,contact_email,contact_phone,players,notes
+"Example University","Chess","Knights","John Doe","john.doe@example.edu","9876543210","John Doe;Jane Smith;Bob Johnson;Alice Brown","Team captain has 5 years experience"</code></pre>
+                        </div>
+                        
+                        <div class="mt-md">
+                            <h4>CSV Guidelines:</h4>
+                            <ul>
+                                <li>Use semicolons (;) to separate multiple player names</li>
+                                <li>Enclose text containing commas in double quotes</li>
+                                <li>Include all required fields for each registration</li>
+                                <li>Use UTF-8 encoding to avoid character issues</li>
+                                <li>One row per team/individual registration</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Payment Information -->
+                <div class="section-sm">
+                    <h2>Registration Fees & Payment</h2>
+                    <div class="card">
+                        <h3 class="card-title">Tournament Fees</h3>
+                        <!-- TODO: Replace with actual fee structure -->
+                        <div class="grid grid-3 mt-md">
+                            <div style="text-align: center; padding: 1rem; background: var(--neutral-100); border-radius: var(--border-radius);">
+                                <h4>Chess</h4>
+                                <p style="font-size: 1.5rem; font-weight: bold; color: var(--primary-color);">₹[FEE]</p>
+                                <p style="font-size: 0.875rem;">Per team/individual</p>
+                            </div>
+                            <div style="text-align: center; padding: 1rem; background: var(--neutral-100); border-radius: var(--border-radius);">
+                                <h4>Basketball</h4>
+                                <p style="font-size: 1.5rem; font-weight: bold; color: var(--primary-color);">₹[FEE]</p>
+                                <p style="font-size: 0.875rem;">Per team</p>
+                            </div>
+                            <div style="text-align: center; padding: 1rem; background: var(--neutral-100); border-radius: var(--border-radius);">
+                                <h4>Cricket</h4>
+                                <p style="font-size: 1.5rem; font-weight: bold; color: var(--primary-color);">₹[FEE]</p>
+                                <p style="font-size: 0.875rem;">Per team</p>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-lg">
+                            <h4>Payment Methods</h4>
+                            <!-- TODO: Replace with actual payment details -->
+                            <div class="grid grid-2">
+                                <div>
+                                    <h5>Bank Transfer</h5>
+                                    <div style="background: var(--neutral-100); padding: 1rem; border-radius: var(--border-radius); font-family: monospace;">
+                                        <p><strong>Account Name:</strong> [ORGANIZER NAME]</p>
+                                        <p><strong>Account Number:</strong> [ACCOUNT NUMBER]</p>
+                                        <p><strong>IFSC Code:</strong> [IFSC CODE]</p>
+                                        <p><strong>Bank:</strong> [BANK NAME]</p>
+                                    </div>
+                                </div>
+                                <div>
+                                    <h5>UPI Payment</h5>
+                                    <div style="background: var(--neutral-100); padding: 1rem; border-radius: var(--border-radius); font-family: monospace;">
+                                        <p><strong>UPI ID:</strong> [UPI-ID]@[PROVIDER]</p>
+                                        <p><strong>Name:</strong> [ORGANIZER NAME]</p>
+                                        <p><strong>QR Code:</strong> Available on request</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="mt-md" style="background: var(--accent-color); color: white; padding: 1rem; border-radius: var(--border-radius);">
+                                <p><strong>Important:</strong> Please include your school name and event in the payment reference/description. Keep payment receipt for your records.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Email Submission -->
+                <div class="section-sm">
+                    <h2>Email Submission</h2>
+                    <div class="card">
+                        <h3 class="card-title">How to Submit Your Registration</h3>
+                        
+                        <div class="grid grid-2 mt-md">
+                            <div>
+                                <h4>Email Details</h4>
+                                <div style="background: var(--neutral-100); padding: 1rem; border-radius: var(--border-radius);">
+                                    <p><strong>Send To:</strong> 
+                                        <span id="registration-email" style="font-family: monospace; background: white; padding: 0.25rem 0.5rem; border-radius: 0.25rem;">
+                                            <!-- TODO: Add registration email -->
+                                            registration@cubs-tournament.org
+                                        </span>
+                                        <button class="copy-btn" data-copy-target="registration-email" style="margin-left: 0.5rem; padding: 0.25rem 0.5rem; font-size: 0.75rem; background: var(--primary-color); color: white; border: none; border-radius: 0.25rem; cursor: pointer;">Copy</button>
+                                    </p>
+                                </div>
+                                
+                                <h4 class="mt-md">Subject Line Format</h4>
+                                <div style="background: var(--neutral-100); padding: 1rem; border-radius: var(--border-radius);">
+                                    <p style="font-family: monospace; background: white; padding: 0.5rem; border-radius: 0.25rem;">
+                                        CUBS Registration — [School Name] — [Event]
+                                    </p>
+                                    <p style="font-size: 0.875rem; margin-top: 0.5rem;">
+                                        <strong>Example:</strong> CUBS Registration — Delhi University — Basketball
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <h4>Attachment Requirements</h4>
+                                <ul>
+                                    <li><strong>File Name:</strong> CUBS_[School]_[Event].csv</li>
+                                    <li><strong>Example:</strong> CUBS_DelhiUniversity_Basketball.csv</li>
+                                    <li><strong>Format:</strong> CSV file only</li>
+                                    <li><strong>Size Limit:</strong> Maximum 2MB</li>
+                                </ul>
+                                
+                                <h4 class="mt-md">Email Content</h4>
+                                <div style="background: var(--neutral-100); padding: 1rem; border-radius: var(--border-radius); font-size: 0.875rem;">
+                                    <p>Include the following in your email:</p>
+                                    <ul style="margin: 0.5rem 0;">
+                                        <li>School/University name</li>
+                                        <li>Event(s) registering for</li>
+                                        <li>Team captain contact details</li>
+                                        <li>Payment confirmation details</li>
+                                        <li>Any special requirements or notes</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Registration Deadline -->
+                <div class="section-sm">
+                    <h2>Important Dates</h2>
+                    <div class="card">
+                        <div class="grid grid-2">
+                            <div>
+                                <h3 class="card-title">Registration Deadline</h3>
+                                <!-- TODO: Add actual deadline -->
+                                <p style="font-size: 1.5rem; font-weight: bold; color: var(--accent-color);">[DD MMM YYYY]</p>
+                                <p>11:59 PM (Last date for email submission)</p>
+                                
+                                <h4 class="mt-md">Payment Deadline</h4>
+                                <!-- TODO: Add payment deadline -->
+                                <p style="font-size: 1.25rem; font-weight: bold; color: var(--primary-color);">[DD MMM YYYY]</p>
+                                <p>Payment must be completed before registration deadline</p>
+                            </div>
+                            
+                            <div>
+                                <h3 class="card-title">Tournament Dates</h3>
+                                <!-- TODO: Add tournament dates -->
+                                <p><strong>Chess:</strong> [DD MMM YYYY]</p>
+                                <p><strong>Basketball:</strong> [DD MMM YYYY]</p>
+                                <p><strong>Cricket:</strong> [DD MMM YYYY] - [DD MMM YYYY]</p>
+                                
+                                <h4 class="mt-md">Venue</h4>
+                                <!-- TODO: Add venue details -->
+                                <p><strong>Location:</strong> [VENUE NAME]</p>
+                                <p><strong>Address:</strong> [VENUE ADDRESS]</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Confirmation Process -->
+                <div class="section-sm">
+                    <h2>Confirmation Process</h2>
+                    <div class="card">
+                        <h3 class="card-title">What Happens After Registration</h3>
+                        
+                        <div class="grid grid-2 mt-md">
+                            <div>
+                                <h4>Confirmation Timeline</h4>
+                                <ul>
+                                    <li><strong>Within 24 hours:</strong> Email acknowledgment</li>
+                                    <li><strong>Within 3 business days:</strong> Registration verification</li>
+                                    <li><strong>Within 5 business days:</strong> Final confirmation with details</li>
+                                    <!-- TODO: Update timeline as needed -->
+                                </ul>
+                                
+                                <h4 class="mt-md">What You'll Receive</h4>
+                                <ul>
+                                    <li>Registration confirmation email</li>
+                                    <li>Tournament schedule and venue details</li>
+                                    <li>Team/participant ID numbers</li>
+                                    <li>Pre-tournament instructions</li>
+                                    <li>Contact information for queries</li>
+                                </ul>
+                            </div>
+                            
+                            <div>
+                                <h4>If Issues Arise</h4>
+                                <ul>
+                                    <li>Incomplete information: We'll request missing details</li>
+                                    <li>Payment issues: Instructions for resolution</li>
+                                    <li>Duplicate registrations: Clarification required</li>
+                                    <li>Late submissions: Case-by-case consideration</li>
+                                </ul>
+                                
+                                <div class="mt-md" style="background: var(--secondary-color); color: white; padding: 1rem; border-radius: var(--border-radius);">
+                                    <p><strong>Need Help?</strong></p>
+                                    <p>Contact us at <a href="mailto:help@cubs-tournament.org" style="color: white; text-decoration: underline;">help@cubs-tournament.org</a> for registration assistance.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Checklist -->
+                <div class="section-sm">
+                    <h2>Registration Checklist</h2>
+                    <div class="card">
+                        <h3 class="card-title">Before You Submit</h3>
+                        <div class="grid grid-2 mt-md">
+                            <div>
+                                <h4>Information Checklist</h4>
+                                <ul style="list-style: none; padding: 0;">
+                                    <li style="margin-bottom: 0.5rem;">☐ School name and details verified</li>
+                                    <li style="margin-bottom: 0.5rem;">☐ Event selection confirmed</li>
+                                    <li style="margin-bottom: 0.5rem;">☐ Team name chosen (if applicable)</li>
+                                    <li style="margin-bottom: 0.5rem;">☐ Captain information complete</li>
+                                    <li style="margin-bottom: 0.5rem;">☐ All player names included</li>
+                                    <li style="margin-bottom: 0.5rem;">☐ Contact details double-checked</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4>Submission Checklist</h4>
+                                <ul style="list-style: none; padding: 0;">
+                                    <li style="margin-bottom: 0.5rem;">☐ CSV file completed correctly</li>
+                                    <li style="margin-bottom: 0.5rem;">☐ File named properly</li>
+                                    <li style="margin-bottom: 0.5rem;">☐ Payment completed</li>
+                                    <li style="margin-bottom: 0.5rem;">☐ Email subject formatted correctly</li>
+                                    <li style="margin-bottom: 0.5rem;">☐ All attachments included</li>
+                                    <li style="margin-bottom: 0.5rem;">☐ Sent before deadline</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Call to Action -->
+                <div class="text-center mt-lg">
+                    <h3>Ready to Register?</h3>
+                    <p class="mb-md">Download the template, complete your information, and submit your registration today!</p>
+                    <div>
+                        <button id="csv-download-btn-2" class="btn btn-primary" style="margin-right: 1rem;">Download CSV Template</button>
+                        <a href="contact.html" class="btn btn-outline">Need Help?</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 CUBS - College and Universities Building Sports. All rights reserved.</p>
+            <p>
+                <a href="privacy.html">Privacy Policy</a> | 
+                <a href="contact.html">Contact</a> | 
+                <!-- TODO: Add social media links -->
+                <a href="#" aria-label="Follow us on social media">Social Media</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+        // Additional CSV download functionality for second button
+        document.addEventListener("DOMContentLoaded", () => {
+            const csvDownloadBtn2 = document.getElementById("csv-download-btn-2")
+            if (csvDownloadBtn2) {
+                csvDownloadBtn2.addEventListener("click", (e) => {
+                    e.preventDefault()
+                    // Trigger the same download as the main button
+                    const mainBtn = document.getElementById("csv-download-btn")
+                    if (mainBtn) {
+                        mainBtn.click()
+                    }
+                })
+            }
+        })
+    </script>
+</body>
+</html>

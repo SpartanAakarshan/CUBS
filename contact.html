@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - CUBS</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Fixed Navigation -->
+    <nav class="nav-fixed">
+        <div class="container">
+            <div class="nav-content">
+                <a href="index.html" class="nav-logo">
+                    <img src="assets/img/cubs-logo.svg" alt="CUBS Logo" height="50">
+                </a>
+                <div class="nav-links">
+                    <a href="about.html">About</a>
+                    <a href="program.html">Program</a>
+                    <a href="partners.html">Partners</a>
+                    <a href="get-involved.html">Get Involved</a>
+                    <a href="contact.html" class="active">Contact</a>
+                </div>
+                <button class="nav-toggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>Get in touch with the CUBS team.</p>
+        </div>
+    </header>
+
+    <!-- Contact Information -->
+    <section class="section contact-info">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <i class="fas fa-envelope"></i>
+                    <h3>General Inquiries</h3>
+                    <p>info@cubs.com</p>
+                    <a href="mailto:info@cubs.com" class="btn-text">Send Email</a>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-handshake"></i>
+                    <h3>Partnership Inquiries</h3>
+                    <p>partners@cubs.com</p>
+                    <a href="mailto:partners@cubs.com" class="btn-text">Send Email</a>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-newspaper"></i>
+                    <h3>Media Inquiries</h3>
+                    <p>media@cubs.com</p>
+                    <a href="mailto:media@cubs.com" class="btn-text">Send Email</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="section contact-form">
+        <div class="container">
+            <h2 class="section-title">Send Us a Message</h2>
+            <form id="contact-form" class="inquiry-form">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone">
+                    </div>
+                    <div class="form-group">
+                        <label for="inquiry-type">Type of Inquiry</label>
+                        <select id="inquiry-type" required>
+                            <option value="">Select Type</option>
+                            <option value="general">General Inquiry</option>
+                            <option value="partnership">Partnership Inquiry</option>
+                            <option value="media">Media Inquiry</option>
+                            <option value="support">Support</option>
+                        </select>
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="5" required></textarea>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-gradient">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Location -->
+    <section class="section location">
+        <div class="container">
+            <h2 class="section-title">Visit Us</h2>
+            <div class="location-content">
+                <div class="address-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Head Office</h3>
+                    <p>123 Sports Avenue<br>Mumbai, Maharashtra 400001<br>India</p>
+                </div>
+                <div class="map-container">
+                    <!-- Placeholder for map -->
+                    <div class="map-placeholder">
+                        <i class="fas fa-map"></i>
+                        <p>Map will be integrated here</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Media -->
+    <section class="section social-connect">
+        <div class="container">
+            <h2 class="section-title">Connect With Us</h2>
+            <div class="social-grid">
+                <a href="#" class="social-card facebook">
+                    <i class="fab fa-facebook"></i>
+                    <h3>Facebook</h3>
+                    <p>Follow us for updates</p>
+                </a>
+                <a href="#" class="social-card twitter">
+                    <i class="fab fa-twitter"></i>
+                    <h3>Twitter</h3>
+                    <p>Join the conversation</p>
+                </a>
+                <a href="#" class="social-card instagram">
+                    <i class="fab fa-instagram"></i>
+                    <h3>Instagram</h3>
+                    <p>See our latest shots</p>
+                </a>
+                <a href="#" class="social-card linkedin">
+                    <i class="fab fa-linkedin"></i>
+                    <h3>LinkedIn</h3>
+                    <p>Professional updates</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="assets/img/cubs-logo.svg" alt="CUBS Logo" height="40">
+                </div>
+                <div class="footer-links">
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                    <a href="contact.html">Contact Us</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 CUBS. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile navigation toggle
+        document.querySelector('.nav-toggle').addEventListener('click', function() {
+            document.querySelector('.nav-links').classList.toggle('active');
+        });
+
+        // Form submission handling
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            // Add form submission logic here
+            alert('Thank you for your message! We will get back to you soon.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+school_name,event,team_name,captain_name,contact_email,contact_phone,players,notes
+"Example University","Chess","EU Chess Team","John Smith","john.smith@example.edu","+1234567890","John Smith, Alice Johnson, Bob Wilson","Dietary requirements: 1 vegetarian"
+"Sample College","Basketball","SC Warriors","Sarah Brown","sarah.b@sample.edu","+0987654321","Sarah Brown, Mike Davis, Chris Lee, Pat Quinn, Alex Kim","Need early arrival for warm-up"
+"Test Institute","Cricket","TI Tigers","Raj Patel","raj.p@test.edu","+1122334455","Raj Patel, Sam White, Tom Green, Jay Blue","Bringing own equipment"

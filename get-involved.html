@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get Involved - CUBS</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Fixed Navigation -->
+    <nav class="nav-fixed">
+        <div class="container">
+            <div class="nav-content">
+                <a href="index.html" class="nav-logo">
+                    <img src="assets/img/cubs-logo.svg" alt="CUBS Logo" height="50">
+                </a>
+                <div class="nav-links">
+                    <a href="about.html">About</a>
+                    <a href="program.html">Program</a>
+                    <a href="partners.html">Partners</a>
+                    <a href="get-involved.html" class="active">Get Involved</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <button class="nav-toggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1>Get Involved</h1>
+            <p>Join the CUBS community and be part of something extraordinary.</p>
+        </div>
+    </header>
+
+    <!-- Role Selection -->
+    <section class="section role-selection">
+        <div class="container">
+            <h2 class="section-title">Choose Your Role</h2>
+            <div class="roles-grid">
+                <div class="role-card" data-form="university">
+                    <i class="fas fa-university"></i>
+                    <h3>For Universities</h3>
+                    <p>Partner with us to provide opportunities for your students</p>
+                    <button class="btn btn-gradient">Apply Now</button>
+                </div>
+                <div class="role-card" data-form="student">
+                    <i class="fas fa-user-graduate"></i>
+                    <h3>For Students</h3>
+                    <p>Register for sports or non-sporting roles</p>
+                    <button class="btn btn-gradient">Register</button>
+                </div>
+                <div class="role-card" data-form="volunteer">
+                    <i class="fas fa-hands-helping"></i>
+                    <h3>For Volunteers</h3>
+                    <p>Help organize and manage CUBS events</p>
+                    <button class="btn btn-gradient">Join Us</button>
+                </div>
+                <div class="role-card" data-form="sponsor">
+                    <i class="fas fa-handshake"></i>
+                    <h3>For Sponsors</h3>
+                    <p>Support college sports and gain brand visibility</p>
+                    <button class="btn btn-gradient">Partner With Us</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Forms -->
+    <section class="section registration-forms">
+        <div class="container">
+            <!-- University Form -->
+            <form id="university-form" class="registration-form hidden">
+                <h3>University Application</h3>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="uni-name">University Name</label>
+                        <input type="text" id="uni-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="uni-location">Location</label>
+                        <input type="text" id="uni-location" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="uni-contact">Contact Person</label>
+                        <input type="text" id="uni-contact" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="uni-email">Email</label>
+                        <input type="email" id="uni-email" required>
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="uni-facilities">Available Sports Facilities</label>
+                        <textarea id="uni-facilities" rows="3" required></textarea>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-gradient">Submit Application</button>
+            </form>
+
+            <!-- Student Form -->
+            <form id="student-form" class="registration-form hidden">
+                <h3>Student Registration</h3>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="student-name">Full Name</label>
+                        <input type="text" id="student-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="student-university">University</label>
+                        <input type="text" id="student-university" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="student-email">Email</label>
+                        <input type="email" id="student-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="student-phone">Phone</label>
+                        <input type="tel" id="student-phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="student-role">Interested Role</label>
+                        <select id="student-role" required>
+                            <option value="">Select Role</option>
+                            <option value="athlete">Athlete</option>
+                            <option value="photographer">Photographer</option>
+                            <option value="journalist">Journalist</option>
+                            <option value="commentator">Commentator</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="student-sport">Sport (if athlete)</label>
+                        <select id="student-sport">
+                            <option value="">Select Sport</option>
+                            <option value="football">Football</option>
+                            <option value="basketball">Basketball</option>
+                            <option value="chess">Chess</option>
+                        </select>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-gradient">Register</button>
+            </form>
+
+            <!-- Volunteer Form -->
+            <form id="volunteer-form" class="registration-form hidden">
+                <h3>Volunteer Application</h3>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="volunteer-name">Full Name</label>
+                        <input type="text" id="volunteer-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="volunteer-email">Email</label>
+                        <input type="email" id="volunteer-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="volunteer-phone">Phone</label>
+                        <input type="tel" id="volunteer-phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="volunteer-area">Area of Interest</label>
+                        <select id="volunteer-area" required>
+                            <option value="">Select Area</option>
+                            <option value="event-management">Event Management</option>
+                            <option value="social-media">Social Media</option>
+                            <option value="technical">Technical Support</option>
+                            <option value="logistics">Logistics</option>
+                        </select>
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="volunteer-experience">Relevant Experience</label>
+                        <textarea id="volunteer-experience" rows="3" required></textarea>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-gradient">Apply</button>
+            </form>
+
+            <!-- Sponsor Form -->
+            <form id="sponsor-form" class="registration-form hidden">
+                <h3>Sponsorship Inquiry</h3>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="sponsor-company">Company Name</label>
+                        <input type="text" id="sponsor-company" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="sponsor-contact">Contact Person</label>
+                        <input type="text" id="sponsor-contact" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="sponsor-email">Email</label>
+                        <input type="email" id="sponsor-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="sponsor-phone">Phone</label>
+                        <input type="tel" id="sponsor-phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="sponsor-package">Interested Package</label>
+                        <select id="sponsor-package" required>
+                            <option value="">Select Package</option>
+                            <option value="silver">Silver Partner</option>
+                            <option value="gold">Gold Partner</option>
+                            <option value="platinum">Platinum Partner</option>
+                        </select>
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="sponsor-message">Additional Information</label>
+                        <textarea id="sponsor-message" rows="3"></textarea>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-gradient">Submit Inquiry</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="assets/img/cubs-logo.svg" alt="CUBS Logo" height="40">
+                </div>
+                <div class="footer-links">
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                    <a href="contact.html">Contact Us</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 CUBS. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile navigation toggle
+        document.querySelector('.nav-toggle').addEventListener('click', function() {
+            document.querySelector('.nav-links').classList.toggle('active');
+        });
+
+        // Form display toggle
+        document.querySelectorAll('.role-card').forEach(card => {
+            card.addEventListener('click', function() {
+                const formId = this.dataset.form + '-form';
+                document.querySelectorAll('.registration-form').forEach(form => {
+                    form.classList.add('hidden');
+                });
+                document.getElementById(formId).classList.remove('hidden');
+                document.getElementById(formId).scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+
+        // Form submission handling
+        document.querySelectorAll('.registration-form').forEach(form => {
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                // Add form submission logic here
+                alert('Thank you for your submission! We will contact you soon.');
+                this.reset();
+                this.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>

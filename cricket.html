@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricket Tournament - CUBS</title>
+    <meta name="description" content="Join CUBS collegiate cricket tournament. Experience T20 format matches with top college teams.">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Cricket Tournament - CUBS">
+    <meta property="og:description" content="Compete in the premier collegiate cricket tournament at CUBS.">
+    <meta property="og:image" content="/assets/img/cricket-og.jpg">
+    <meta property="og:url" content="https://cubs.example.com/cricket">
+    
+    <!-- Styles -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/styles.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="/assets/img/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="/" class="logo">
+                <img src="/assets/img/logo.svg" alt="CUBS Logo" width="120" height="40">
+            </a>
+            
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+            
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="/disciplines.html">Disciplines</a></li>
+                    <li><a href="/schedule.html">Schedule</a></li>
+                    <li><a href="/teams.html">Teams</a></li>
+                    <li><a href="/register.html" class="btn btn-primary">Register</a></li>
+                    <li><a href="/contact.html">Contact</a></li>
+                    <li><a href="/about.html">About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="discipline-hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1>Cricket Tournament</h1>
+                        <p class="lead">Experience the gentleman's game at its finest in our collegiate cricket tournament.</p>
+                        <div class="hero-cta">
+                            <a href="/register.html" class="btn btn-primary register-link" data-event="Cricket">Register Now</a>
+                            <a href="#schedule" class="btn btn-secondary">View Schedule</a>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <img src="/assets/img/cricket-hero.jpg" alt="Cricket match in progress" width="600" height="400" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Competition Details -->
+        <section class="competition-details">
+            <div class="container">
+                <div class="details-grid">
+                    <div class="detail-card">
+                        <h2>Format</h2>
+                        <ul>
+                            <li>T20 format matches</li>
+                            <li>League stage followed by knockouts</li>
+                            <li>20 overs per innings</li>
+                            <li>Standard ICC T20 rules apply</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="detail-card">
+                        <h2>Eligibility</h2>
+                        <ul>
+                            <li>Teams must have 11-15 players</li>
+                            <li>All players must be enrolled students</li>
+                            <li>Valid student ID required</li>
+                            <li>Mixed gender teams allowed</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="detail-card">
+                        <h2>Equipment</h2>
+                        <ul>
+                            <li>Standard cricket ground provided</li>
+                            <li>Match balls provided</li>
+                            <li>Teams must bring colored kit</li>
+                            <li>Basic protective gear available</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Schedule -->
+        <section id="schedule" class="schedule">
+            <div class="container">
+                <h2>Tournament Schedule</h2>
+                <!-- TODO: Update schedule details -->
+                <div class="schedule-grid">
+                    <div class="day">
+                        <h3>Day 1 - October 19, 2025</h3>
+                        <ul>
+                            <li><strong>8:00 AM</strong> - Team Registration</li>
+                            <li><strong>9:00 AM</strong> - Opening Ceremony</li>
+                            <li><strong>10:00 AM</strong> - League Matches Begin</li>
+                            <li><strong>7:00 PM</strong> - Day 1 Matches End</li>
+                        </ul>
+                    </div>
+                    <div class="day">
+                        <h3>Day 2 - October 20, 2025</h3>
+                        <ul>
+                            <li><strong>9:00 AM</strong> - Quarter Finals</li>
+                            <li><strong>1:00 PM</strong> - Semi Finals</li>
+                            <li><strong>5:00 PM</strong> - Finals</li>
+                            <li><strong>7:30 PM</strong> - Prize Distribution</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq">
+            <div class="container">
+                <h2>Frequently Asked Questions</h2>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false">
+                            <h3>What's the match format?</h3>
+                        </button>
+                        <div class="faq-content" hidden>
+                            <p>All matches follow T20 format with 20 overs per innings. Power play rules and field restrictions as per standard T20 regulations.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false">
+                            <h3>Are colored kits required?</h3>
+                        </button>
+                        <div class="faq-content" hidden>
+                            <p>Yes, teams must wear matching colored clothing. White cricket clothing is not permitted for better visibility with the white ball.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false">
+                            <h3>What about equipment?</h3>
+                        </button>
+                        <div class="faq-content" hidden>
+                            <p>Match balls will be provided. Teams should bring their own bats, pads, gloves, and helmets. Some basic protective gear is available if needed.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false">
+                            <h3>How many substitutes are allowed?</h3>
+                        </button>
+                        <div class="faq-content" hidden>
+                            <p>Teams can name up to 4 substitutes. Super-sub rule applies where one nominated substitute can replace any player during the match.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="contact-info">
+            <div class="container">
+                <h2>Need Help?</h2>
+                <p>Contact our Cricket Tournament Coordinator:</p>
+                <!-- TODO: Update contact details -->
+                <div class="contact-details">
+                    <p>Email: <a href="mailto:cricket@cubs.example" class="contact-link">cricket@cubs.example</a></p>
+                    <p>Phone: +1 234 567 8900</p>
+                </div>
+                <div class="contact-cta">
+                    <a href="/register.html" class="btn btn-primary register-link" data-event="Cricket">Register for Cricket</a>
+                    <a href="/downloads/sample-registration.csv" class="btn btn-secondary download-csv">Download Registration Form</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <!-- TODO: Update contact details -->
+                <address>
+                    <p>Email: <a href="mailto:info@cubs.example">info@cubs.example</a></p>
+                    <p>Phone: +1 234 567 8900</p>
+                    <p>Address: 123 Sports Avenue<br>University District<br>City, State 12345</p>
+                </address>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="/register.html">Register</a></li>
+                    <li><a href="/schedule.html">Schedule</a></li>
+                    <li><a href="/disciplines.html">Disciplines</a></li>
+                    <li><a href="/contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Legal</h3>
+                <ul>
+                    <li><a href="/privacy.html">Privacy Policy</a></li>
+                    <li><a href="/terms.html">Terms of Use</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <!-- TODO: Add social media links -->
+                    <a href="#" aria-label="Follow us on Twitter">Twitter</a>
+                    <a href="#" aria-label="Follow us on Facebook">Facebook</a>
+                    <a href="#" aria-label="Follow us on Instagram">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="container copyright">
+            <p>&copy; 2025 College & Universities Building Sports. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script type="module" src="/assets/js/main.js"></script>
+</body>
+</html>

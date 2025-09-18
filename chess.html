@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chess Competition - CUBS</title>
+    <meta name="description" content="Compete in CUBS collegiate chess tournament. Learn about format, eligibility, equipment requirements, and registration details.">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Chess Competition - CUBS">
+    <meta property="og:description" content="Join the ultimate collegiate chess competition at CUBS.">
+    <meta property="og:image" content="/assets/img/chess-og.jpg">
+    <meta property="og:url" content="https://cubs.example.com/chess">
+    
+    <!-- Styles -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/styles.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="/assets/img/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="/" class="logo">
+                <img src="/assets/img/logo.svg" alt="CUBS Logo" width="120" height="40">
+            </a>
+            
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+            
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="/disciplines.html">Disciplines</a></li>
+                    <li><a href="/schedule.html">Schedule</a></li>
+                    <li><a href="/teams.html">Teams</a></li>
+                    <li><a href="/register.html" class="btn btn-primary">Register</a></li>
+                    <li><a href="/contact.html">Contact</a></li>
+                    <li><a href="/about.html">About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="discipline-hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1>Chess Competition</h1>
+                        <p class="lead">Experience the ultimate test of strategy and intellect in our collegiate chess championship.</p>
+                        <div class="hero-cta">
+                            <a href="/register.html" class="btn btn-primary register-link" data-event="Chess">Register Now</a>
+                            <a href="#schedule" class="btn btn-secondary">View Schedule</a>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <img src="/assets/img/chess-hero.jpg" alt="Chess players in competition" width="600" height="400" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Competition Details -->
+        <section class="competition-details">
+            <div class="container">
+                <div class="details-grid">
+                    <div class="detail-card">
+                        <h2>Format</h2>
+                        <ul>
+                            <li>Swiss system tournament with team scoring</li>
+                            <li>7 rounds over two days</li>
+                            <li>90 minutes per player with 30-second increment</li>
+                            <li>Team scores based on top 3 individual performances</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="detail-card">
+                        <h2>Eligibility</h2>
+                        <ul>
+                            <li>Open to all enrolled college/university students</li>
+                            <li>Teams must have 3-4 players</li>
+                            <li>Valid student ID required</li>
+                            <li>No rating requirements</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="detail-card">
+                        <h2>Equipment</h2>
+                        <ul>
+                            <li>Standard chess sets provided</li>
+                            <li>Digital clocks available</li>
+                            <li>Players may bring FIDE-approved equipment</li>
+                            <li>Scoresheets provided</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Schedule -->
+        <section id="schedule" class="schedule">
+            <div class="container">
+                <h2>Tournament Schedule</h2>
+                <!-- TODO: Update schedule details -->
+                <div class="schedule-grid">
+                    <div class="day">
+                        <h3>Day 1 - October 15, 2025</h3>
+                        <ul>
+                            <li><strong>8:00 AM</strong> - Registration & Equipment Check</li>
+                            <li><strong>9:00 AM</strong> - Opening Ceremony</li>
+                            <li><strong>9:30 AM</strong> - Round 1</li>
+                            <li><strong>2:00 PM</strong> - Round 2</li>
+                            <li><strong>6:30 PM</strong> - Round 3</li>
+                        </ul>
+                    </div>
+                    <div class="day">
+                        <h3>Day 2 - October 16, 2025</h3>
+                        <ul>
+                            <li><strong>9:00 AM</strong> - Round 4</li>
+                            <li><strong>1:30 PM</strong> - Round 5</li>
+                            <li><strong>6:00 PM</strong> - Final Round</li>
+                            <li><strong>9:00 PM</strong> - Prize Distribution</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq">
+            <div class="container">
+                <h2>Frequently Asked Questions</h2>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false">
+                            <h3>What's the time control format?</h3>
+                        </button>
+                        <div class="faq-content" hidden>
+                            <p>90 minutes per player with 30-second increment from move 1. This is a standard FIDE time control that allows for quality chess while maintaining a reasonable schedule.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false">
+                            <h3>Are ratings required?</h3>
+                        </button>
+                        <div class="faq-content" hidden>
+                            <p>No, ratings are not required to participate. However, if you have a FIDE or national rating, please provide it during registration for proper pairing purposes.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false">
+                            <h3>What happens if a team has only 3 players?</h3>
+                        </button>
+                        <div class="faq-content" hidden>
+                            <p>Teams can compete with 3 players. While having 4 players provides backup, team scores are calculated based on the top 3 individual performances.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false">
+                            <h3>Is there a dress code?</h3>
+                        </button>
+                        <div class="faq-content" hidden>
+                            <p>Smart casual attire is required. Team uniforms are encouraged but not mandatory. Please avoid clothing with excessive branding or distracting elements.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="contact-info">
+            <div class="container">
+                <h2>Need Help?</h2>
+                <p>Contact our Chess Competition Coordinator:</p>
+                <!-- TODO: Update contact details -->
+                <div class="contact-details">
+                    <p>Email: <a href="mailto:chess@cubs.example" class="contact-link">chess@cubs.example</a></p>
+                    <p>Phone: +1 234 567 8900</p>
+                </div>
+                <div class="contact-cta">
+                    <a href="/register.html" class="btn btn-primary register-link" data-event="Chess">Register for Chess</a>
+                    <a href="/downloads/sample-registration.csv" class="btn btn-secondary download-csv">Download Registration Form</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <!-- TODO: Update contact details -->
+                <address>
+                    <p>Email: <a href="mailto:info@cubs.example">info@cubs.example</a></p>
+                    <p>Phone: +1 234 567 8900</p>
+                    <p>Address: 123 Sports Avenue<br>University District<br>City, State 12345</p>
+                </address>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="/register.html">Register</a></li>
+                    <li><a href="/schedule.html">Schedule</a></li>
+                    <li><a href="/disciplines.html">Disciplines</a></li>
+                    <li><a href="/contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Legal</h3>
+                <ul>
+                    <li><a href="/privacy.html">Privacy Policy</a></li>
+                    <li><a href="/terms.html">Terms of Use</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <!-- TODO: Add social media links -->
+                    <a href="#" aria-label="Follow us on Twitter">Twitter</a>
+                    <a href="#" aria-label="Follow us on Facebook">Facebook</a>
+                    <a href="#" aria-label="Follow us on Instagram">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="container copyright">
+            <p>&copy; 2025 College & Universities Building Sports. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script type="module" src="/assets/js/main.js"></script>
+</body>
+</html>

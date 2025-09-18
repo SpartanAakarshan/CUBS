@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CUBS - Colleges & Universities Building Sports</title>
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav-scroll" id="mainNav">
+        <div class="container">
+            <div class="nav-content">
+                <a href="index.html" class="nav-logo">
+                    <img src="assets/images/cubs-logo.png" alt="CUBS Logo" height="50">
+                </a>
+                <div class="nav-links">
+                    <a href="about.html">About</a>
+                    <a href="program.html">Program</a>
+                    <a href="partners.html">Partners</a>
+                    <a href="get-involved.html">Get Involved</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <button class="nav-toggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+            </button>
+            </div>
+        </div>
+    </nav>
+
+        <!-- Hero Section -->
+        <section class="hero">
+        <div class="hero-content container">
+            <h1>Building The Future of College Sports</h1>
+            <p class="hero-subtitle">Multi-sport, Multi-city, Youth-driven sports platform</p>
+                    <div class="hero-cta">
+                <a href="register.html" class="btn btn-gradient">Register Now</a>
+                <a href="about.html" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+    </section>
+
+    <!-- Intro Section -->
+    <section class="section intro">
+        <div class="container">
+            <h2 class="section-title">Welcome to CUBS</h2>
+            <p class="intro-text">
+                CUBS is revolutionizing college sports by creating a dynamic, inclusive platform 
+                that brings together athletes, institutions, and opportunities across cities.
+            </p>
+            </div>
+        </section>
+
+    <!-- Stats Section -->
+    <section class="section stats">
+            <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <i class="fas fa-university"></i>
+                    <h3>50+</h3>
+                    <p>Partner Colleges</p>
+                        </div>
+                <div class="stat-card">
+                    <i class="fas fa-basketball-ball"></i>
+                    <h3>10+</h3>
+                    <p>Sports Disciplines</p>
+                        </div>
+                <div class="stat-card">
+                    <i class="fas fa-tv"></i>
+                    <h3>100+</h3>
+                    <p>Live Broadcasts</p>
+                        </div>
+                <div class="stat-card">
+                    <i class="fas fa-users"></i>
+                    <h3>5000+</h3>
+                    <p>Active Athletes</p>
+                </div>
+                </div>
+            </div>
+        </section>
+
+    <!-- Partners Section -->
+    <section class="section partners">
+            <div class="container">
+            <h2 class="section-title">Our Partners</h2>
+            <div class="partners-grid">
+                <!-- Partner logos will go here -->
+                <div class="partner-placeholder"></div>
+                <div class="partner-placeholder"></div>
+                <div class="partner-placeholder"></div>
+                <div class="partner-placeholder"></div>
+                        </div>
+                        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="section cta">
+        <div class="container">
+            <h2>Ready to Join CUBS?</h2>
+            <p>Whether you're a student, institution, or potential partner, we have a place for you.</p>
+            <div class="cta-buttons">
+                <a href="register.html" class="btn btn-gradient">Register Now</a>
+                <a href="partners.html" class="btn btn-outline">Partner With Us</a>
+                <a href="volunteer.html" class="btn btn-outline">Volunteer</a>
+                </div>
+            </div>
+        </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+            <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="assets/images/cubs-logo.png" alt="CUBS Logo" height="40">
+                </div>
+                <div class="footer-links">
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                    <a href="contact.html">Contact Us</a>
+            </div>
+                <div class="footer-social">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 CUBS. All rights reserved.</p>
+        </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Scroll Navigation -->
+    <script>
+        // Navigation scroll effect
+        window.addEventListener('scroll', function() {
+            const nav = document.getElementById('mainNav');
+            if (window.scrollY > 50) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile navigation toggle
+        document.querySelector('.nav-toggle').addEventListener('click', function() {
+            document.querySelector('.nav-links').classList.toggle('active');
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
